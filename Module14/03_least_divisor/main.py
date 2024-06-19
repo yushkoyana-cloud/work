@@ -14,11 +14,11 @@
 # Наименьший делитель, отличный от единицы: 17
 
 
-def number(n):
-    for i in range(2, n + 1):
-        if n % i == 0:
-            return i
+def numbers(number):
+    for point_idx in range(2, number + 1):
+        if number % point_idx == 0:
+            return point_idx
 
 
 num = int(input("Введите натуральное число :"))
-print("Наименьший делитель, отличный от единицы: ", number(num))
+print("Наименьший делитель, отличный от единицы: ", numbers(num))
