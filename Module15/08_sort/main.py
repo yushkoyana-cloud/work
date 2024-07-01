@@ -1,10 +1,10 @@
-# TODO здесь писать код
 import random
+
 value_list = []
 count_2 = 0
 
-while count_2 < 15 :
-    value_list.append(random.randint(1, 15) )
+while count_2 < 15:
+    value_list.append(random.randint(1, 15))
     count_2 += 1
 print("До сортировки: ", value_list)
 
@@ -19,13 +19,3 @@ while count < count_list:
     count += 1
 
 print("После сортировки", value_list)
-
-
-
-
-
-
-
-
-
-

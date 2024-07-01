@@ -1,4 +1,3 @@
-# TODO здесь писать код
 while True:
     original_list = []
     amount = int(input('Введите кол-во символов в списке: '))

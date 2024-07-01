@@ -12,4 +12,4 @@ for _ in range(quantity):
     else:
         new_films.append(why_films)
 
-print("Ваш список любимых фильмов: ", new_films, end=" ")
+print("Ваш список любимых фильмов:", ', '.join(new_films), end=" ")  # так тоже можно

@@ -1,4 +1,3 @@
-# TODO здесь писать код
 numbers_list = [7, 14, 3, 18, 21, 10, 9, 6]
 new_numbers_list = []
 count = 0

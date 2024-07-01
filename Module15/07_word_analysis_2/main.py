@@ -3,7 +3,7 @@ amount = int(input("Введите кол-во слов в списке: "))
 for _ in range(amount):
     value = input("Введите слово: ")
     original_list.append(value)
-print("Список введеных слов: ", original_list)
+print("Список введенных слов: ", original_list)
 
 palindrome_list = []
 

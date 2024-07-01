@@ -1,4 +1,3 @@
-# TODO здесь писать код
 container = int(input("Введите количество контейнеров: "))
 weights = []
 count = 0
