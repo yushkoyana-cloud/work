@@ -1,24 +1,23 @@
+# TODO переписать программу
+def number(num, number_stand):
+    count = 0
+    for i in num:
+        if i == number_stand:
+            count += 1
+            if number_stand == 5:
+                num.remove(i)
+    return count
+
+
 a = [1, 5, 3]
 b = [1, 5, 1, 5]
 c = [1, 3, 1, 5, 3, 3]
-for i in b:
-    a.append(i)
-t = 0
-for i in a:
-    if i == 5:
-        t += 1
-print(t)
-d = []
-for i in a:
-    if i != 5:
-        d.append(i)
-for i in c:
-    d.append(i)
-t = 0
-for i in d:
-    if i == 3:
-        t += 1
-print(t)
-print(d)
+a.extend(b)
+print("Список после первого первого объединения:", a)
 
-# TODO переписать программу
+count_1 = number(a, 5)
+print("Кол-во цифр 5 при первом объединении: ", count_1)
+a.extend(c)
+count_1 = number(a, 3)
+print("Кол-во цифр 3 при первом объединении: ", count_1)
+print("Итоговый список:", a)
