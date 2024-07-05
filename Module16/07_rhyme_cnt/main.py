@@ -18,7 +18,7 @@ while len(list_people) != 1:
         if count_delete == counting:
             print("\nТекущий круг людей: ", list_people)
             print("Начало счета с номера ", count_start)
-            print('Выбывает игрок под номером :', index)
+            print("Выбывает игрок под номером:", index)
             if list_people.index(index) != len(list_people)-1:
                 count_start = list_people[list_people.index(index) + 1]
             else:
@@ -30,4 +30,4 @@ while len(list_people) != 1:
             count_delete += 1
 
 
-print('Остался игрок под номером :', str(list_people[0]))
+print("Остался игрок под номером: ", str(list_people[0]))
