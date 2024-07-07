@@ -1,12 +1,9 @@
-# TODO здесь писать код
 def is_palindrome(num_list):
     reverse_list = []
     for i_num in range(len(num_list) - 1, -1, -1):
         reverse_list.append(num_list[i_num])
-    if reverse_list == num_list:
-        return True
-    else:
-        return False
+    return reverse_list == num_list  # так тоже можно
+
 
 nums = [1, 2, 3, 3]
 new_nums = []

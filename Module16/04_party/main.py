@@ -13,6 +13,7 @@ while question != "пора спать":
     elif question == "ушел":
         question_name = input("Имя гостя: ")
         guests.remove(question_name)
+        # TODO если имя окажется недопустимым, произойдёт ошибка. Добавьте проверку not in на наличие имени в списке
         print("Пока", question_name, "!")
     elif question == "пора спать":
         print("Вечеринка закончилась, все легли спать.")

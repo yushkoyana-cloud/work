@@ -1,4 +1,3 @@
-# TODO переписать программу
 def number(num, number_stand):
     count = 0
     for i in num:
@@ -8,6 +7,10 @@ def number(num, number_stand):
                 num.remove(i)
     return count
 
+
+# NOTE весь метод number можно было бы заменить подобной конструкцией:
+# while 5 in a:
+#     a.remove(5)
 
 a = [1, 5, 3]
 b = [1, 5, 1, 5]
