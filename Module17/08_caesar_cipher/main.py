@@ -5,6 +5,7 @@ def caesars_cipher(question_1, shift_1):
         new += sim_2
     return new
 
+
 alphabet = "абвгдеёжзийклмнопрстуфхцчшщъыьэюя"
 question = input("Введите строку: ")
 shift = int(input("Введите число сдвига: "))
