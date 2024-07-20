@@ -6,4 +6,4 @@ print(index_1)
 index_2 = word.rindex("h")
 print(index_2)
 word2 = word1[index_1 + 1 : index_2 ]
-print(word2[::-1])
+print(''.join(word2[::-1]))  # NOTE таким образом получится собрать из списка символов единую строку
