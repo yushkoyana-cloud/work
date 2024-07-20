@@ -1,20 +1,19 @@
-## Задача 1. Информация о системе
-### Что нужно сделать
-Соберите информацию об операционной системе и версии Python. Скопируйте код ниже в main.py и запустите. Так преподавателям будет проще помочь вам, если возникнут ошибки.
+msg = input("Введите строку: ")
+index_of_letter = int(input("Номер символа: ")) - 1 # сразу отнимаем 1, чтобы превратить номер в индекс
+letters = list(msg)
+count = 0
+if index_of_letter > 0:
+print("Символ слева:", letters[index_of_letter - 1])
+if letters[index_of_letter - 1] == letters[index_of_letter]:
+count += 1
+if index_of_letter < len(letters) - 1:
+print("Символ справа:", letters[index_of_letter + 1])
+if letters[index_of_letter + 1] == letters[index_of_letter]:
+count += 1
 
-```python
-import platform
-import sys
-
-info = 'OS info is \n{}\n\nPython version is {} {}'.format(
-    platform.uname(),
-    sys.version,
-    platform.architecture(),
-)
-print(info)
-
-with open('os_info.txt', 'w', encoding='utf8') as file:
-    file.write(info)
-```
-### Что оценивается
-- Создан файл «os_info.txt» с информацией об операционной системе и версии Python.
+if count == 0:
+print("Таких же символов нет.")
+elif count == 1:
+print("Есть ровно один такой же символ.")
+elif count == 2:
+print("Таких символов два.")
