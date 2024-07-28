@@ -18,10 +18,8 @@ for i in range(1, len(original_list)):
     third_text = third_text.join(new_list)
 
     if third_text == first_text:
-        print_t = " ".join(["Первая строка получается из второй со сдвигом", str(i)])
+        print(" ".join(["Первая строка получается из второй со сдвигом", str(i)]))
         break
 
     if count == len(original_list) and print_t == "":
-        print_t = "Первую строку нельзя получить из второй с помощью циклического сдвига."
-
-print(print_t)
+        print("Первую строку нельзя получить из второй с помощью циклического сдвига.")
