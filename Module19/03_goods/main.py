@@ -24,4 +24,18 @@ store = {
     ],
 }
 
-# TODO здесь писать код
+for i in goods:
+
+    quantity = 0
+    summ = 0
+
+    if store.get(goods[i]):
+        for j in range(len(store[goods[i]])):
+            elem_dict = store[goods[i]][j]
+            if elem_dict.get("quantity"):
+                quantity += elem_dict["quantity"]
+
+            if elem_dict.get("price"):
+                summ += quantity * elem_dict["price"]
+
+    print("{0} - {1} штук, стоимость {2} руб.".format(i, quantity, summ))
