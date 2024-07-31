@@ -21,4 +21,4 @@ for k in some_dict:
 print("Инвертированный словарь частот: ")
 
 for j in new_dect:
-    print((f"{j} : {new_dect[j]}"))
+    print(f"{j} : {new_dect[j]}")  # NOTE дополнительные скобки здесь не требуются

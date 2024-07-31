@@ -45,7 +45,7 @@ data = {
 }
 
 # 5 задача
-if data.get("tokens", {})[1].get("sec_token_info", {}).get("price", {}) != None:
+if data.get("tokens", {})[1].get("sec_token_info", {}).get("price", {}) is not None:  # NOTE стиль кода
     data["tokens"][1]["sec_token_info"]["total_price"] = data["tokens"][1]["sec_token_info"].pop("price")
 
 # 4 задача
@@ -63,3 +63,6 @@ if data.get("ETH"):
 # 1 задача
 for i in data.keys():
     print(f"Ключ: {i}, значение ключа: {data[i]}")
+
+for i, value in data.items():  # так тоже можно, используя распаковку
+    print(f"Ключ: {i}, значение ключа: {value}")

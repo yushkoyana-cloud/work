@@ -39,3 +39,10 @@ for i in goods:
                 summ += quantity * elem_dict["price"]
 
     print("{0} - {1} штук, стоимость {2} руб.".format(i, quantity, summ))
+
+# NOTE альтернативный способ решения с применением распаковки, генераторных выражений и f-строки:
+for good_name, goods_id in goods.items():
+    goodss = store[goods_id]
+    total_quantity = sum(i["quantity"] for i in goodss)
+    total_price = sum(i["quantity"] * i["price"] for i in goodss)
+    print(f"{good_name} — {total_quantity} шт., стоимость {total_price} руб.")
