@@ -63,3 +63,4 @@ if data.get("ETH"):
 # 1 задача
 for i, value in data.items():
     print(f"Ключ: {i}, значение ключа: {value}")
+#Задача
