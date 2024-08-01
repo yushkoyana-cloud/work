@@ -1,8 +1,22 @@
 count_order = int(input("Введите количество заказов: "))
 order_dict = dict()
+
+numerals = {
+    1: "Первый",
+    2: "Второй",
+    3: "Третий",
+    4: "Четвёртый",
+    5: "Пятый",
+    6: "Шестой",
+    7: "Седьмой",
+    8: "Восьмой",
+    9: "Девятый",
+    10: "Десятый"
+}
+
+
 for i in range(count_order):
-    order = input(f"\nВведите {i + 1} заказ через пробел - "
-                  "Фамилия, Наименование пиццы, количество: ")
+    order = input(f"{numerals[i + 1]} заказ: ")
     order_list = order.split()
     if len(order_list) == 3:
         if not order_dict.get(order_list[0]):
