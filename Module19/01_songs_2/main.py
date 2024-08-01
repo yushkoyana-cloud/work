@@ -9,5 +9,10 @@ violator_songs = {
     'Blue Dress': 4.29,
     'Clean': 5.83
 }
-
-# TODO здесь писать код
+count = 0
+count_songs = int(input("Введите количество пеcен: "))
+for i in range(count_songs):
+    songs = input("Введите название песни: ")
+    if violator_songs.get(songs):
+        count += violator_songs.get(songs)
+print(f"Время звучания песен '{round(count, 3)}' минуты")

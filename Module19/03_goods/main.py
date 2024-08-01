@@ -24,4 +24,13 @@ store = {
     ],
 }
 
-# TODO здесь писать код
+for i in goods:
+
+    quantity = 0
+    summ = 0
+
+for good_name, goods_id in goods.items():
+    goodss = store[goods_id]
+    total_quantity = sum(i["quantity"] for i in goodss if i.get("quantity"))
+    total_price = sum(i["quantity"] * i["price"] for i in goodss if i.get("quantity") and i.get("price"))
+    print(f"{good_name} — {total_quantity} шт., стоимость {total_price} руб.")

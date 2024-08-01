@@ -44,5 +44,23 @@ data = {
     ]
 }
 
+# 5 задача
+if data.get("tokens", {})[1].get("sec_token_info", {}).get("price", {}) is not None:  # NOTE стиль кода
+    data["tokens"][1]["sec_token_info"]["total_price"] = data["tokens"][1]["sec_token_info"].pop("price")
 
-# TODO здесь писать код
+# 4 задача
+for i in range(len(data.get("tokens"))):
+    data["ETH"]["total_out"] += data["tokens"][i].pop("total_out")
+
+# 3 задача
+if data.get("tokens", {})[0].get("fst_token_info", {}).get("name", {}):
+    data["tokens"][0]["fst_token_info"]["name"] = "doge"
+
+# 2 задача
+if data.get("ETH"):
+    data["ETH"]["total_diff"] = 100
+
+# 1 задача
+for i, value in data.items():
+    print(f"Ключ: {i}, значение ключа: {value}")
+#Задача
