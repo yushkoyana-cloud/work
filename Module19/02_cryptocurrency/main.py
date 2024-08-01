@@ -61,8 +61,5 @@ if data.get("ETH"):
     data["ETH"]["total_diff"] = 100
 
 # 1 задача
-for i in data.keys():
-    print(f"Ключ: {i}, значение ключа: {data[i]}")
-
-for i, value in data.items():  # так тоже можно, используя распаковку
+for i, value in data.items():
     print(f"Ключ: {i}, значение ключа: {value}")
