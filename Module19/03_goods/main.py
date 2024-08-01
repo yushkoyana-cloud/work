@@ -29,20 +29,8 @@ for i in goods:
     quantity = 0
     summ = 0
 
-    if store.get(goods[i]):
-        for j in range(len(store[goods[i]])):
-            elem_dict = store[goods[i]][j]
-            if elem_dict.get("quantity"):
-                quantity += elem_dict["quantity"]
-
-            if elem_dict.get("price"):
-                summ += quantity * elem_dict["price"]
-
-    print("{0} - {1} штук, стоимость {2} руб.".format(i, quantity, summ))
-
-# NOTE альтернативный способ решения с применением распаковки, генераторных выражений и f-строки:
 for good_name, goods_id in goods.items():
     goodss = store[goods_id]
-    total_quantity = sum(i["quantity"] for i in goodss)
-    total_price = sum(i["quantity"] * i["price"] for i in goodss)
+    total_quantity = sum(i["quantity"] for i in goodss if i.get("quantity"))
+    total_price = sum(i["quantity"] * i["price"] for i in goodss if i.get("quantity") and i.get("price"))
     print(f"{good_name} — {total_quantity} шт., стоимость {total_price} руб.")
