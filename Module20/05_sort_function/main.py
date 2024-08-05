@@ -15,3 +15,6 @@ def sorted_tuple(my_tuple_new):
 
 my_tuple = (6, 3, -1, 8, 4, 10, -5)
 print(sorted_tuple(my_tuple))
+
+my_tuple = (6, 3, -1, 8, 4, 10, -5.5)  # проверяем, что сортировка не происходит
+print(sorted_tuple(my_tuple))
