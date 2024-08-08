@@ -13,4 +13,6 @@ def pro_sum(*args, result=0):
 
     return result
 
+
 print(pro_sum([[1, 2, [3]], [1], 3]))
+print(pro_sum(1, 2, 3, 4, 5))
