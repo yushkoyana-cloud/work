@@ -32,11 +32,8 @@ site = {
         }
     }
 }
-
 quantity = int(input("Сколько сайтов: "))
 list_site = []
-list_site.append("Сайт для Iphone:")
-list_site.append(site)
 for i in range(quantity):
     site_copy = deep_copy(site)
     product = input("Введите название продукта для нового сайта: ")
@@ -44,5 +41,5 @@ for i in range(quantity):
     list_site.append(f"Сайт для {product}:")
     list_site.append(site_copy)
 
-for j in list_site:
-    print(j)
+    for j in list_site:
+        print(j)
