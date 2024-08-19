@@ -1,5 +1,6 @@
 import zipfile
 import os
+from pprint import pprint
 
 with zipfile.ZipFile('voina-i-mir.zip', 'r') as zip_ref:
     zip_ref.extractall('unpacked_files')
@@ -19,4 +20,5 @@ for i_file in os.listdir('unpacked_files'):
                         zip_dict[j_text] = 1
     file.close()
 sorted(zip_dict.items(), key=lambda item: item[1], reverse=True)
-print(zip_dict)
+# NOTE сортировка должна быть выполнена сначала по убыванию доли, потом по алфавиту
+pprint(zip_dict)  # так тоже можно
