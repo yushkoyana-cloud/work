@@ -14,7 +14,7 @@ try:
 
                 if not user_name.isalpha():
                     raise NameError
-                if not "@" in user_email and not "." in user_email:
+                if "@" not in user_email and "." not in user_email:  # NOTE правильная запись этого оператора
                     raise SyntaxError
                 if not 10 <= int(user_age) <= 99:
                     raise ValueError

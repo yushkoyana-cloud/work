@@ -25,4 +25,3 @@ while True:
     except FileNotFoundError:
         with open(full_path, "w", encoding="utf-8") as write_file:
             write_file.write("")
-

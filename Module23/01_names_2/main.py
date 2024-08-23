@@ -16,5 +16,3 @@ except FileNotFoundError:
     print("Файл не найден!")
 finally:
     print("Найденная сумма символов: ", summ)
-
-
