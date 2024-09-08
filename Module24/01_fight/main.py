@@ -1,6 +1,6 @@
 from random import randint
 
-
+#Класс Воин
 class Warrior:
 
     def __init__(self, name, health, attack_power):
