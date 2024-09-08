@@ -1,10 +1,7 @@
 class Cell:
 
     def check_list(array, index):
-        if array[index] == 0:
-            return True
-        else:
-            return False
+        return array[index] == 0  # так тоже можно
 
 
 class Board:
@@ -51,7 +48,8 @@ class Game:
                     else:
                         print("Клетка занята. Попробуйте еще раз.")
 
-    def check_winner(list_board, player):
+    @classmethod
+    def check_winner(cls, list_board, player):
         # Проверка на победу по горизонталям
         for i in range(0, 9, 3):
             if list_board[i] == list_board[i + 1] == list_board[i + 2] == player:

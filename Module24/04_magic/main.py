@@ -7,8 +7,6 @@ class Water:
             return Steam()
         elif isinstance(other, Earth):
             return Dirt()
-        else:
-            return None
 
 class Air:
     def __add__(self, other):
@@ -20,8 +18,6 @@ class Air:
             return Dust()
         elif isinstance(other, Air):
             return Hurricane()
-        else:
-            return None
 
 
 
@@ -33,8 +29,6 @@ class Fire:
             return Lightning()
         elif isinstance(other, Earth):
             return Lava()
-        else:
-            return None
 
 class Earth:
     def __add__(self, other):
@@ -44,8 +38,6 @@ class Earth:
             return Dust()
         elif isinstance(other, Fire):
             return Lava()
-        else:
-            return None
 
 
 class Storm:
