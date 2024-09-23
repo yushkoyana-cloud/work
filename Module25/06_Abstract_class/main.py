@@ -1,11 +1,8 @@
 import abc
-
-
 class Shape(abc.ABC):
     @abc.abstractmethod
     def area(self):
         pass
-
 
 class Rectangle(Shape):
     def __init__(self, width, height):
@@ -15,14 +12,12 @@ class Rectangle(Shape):
     def area(self):
         return self.width * self.height
 
-
 class Circle(Shape):
     def __init__(self, radius):
         self.radius = radius
 
     def area(self):
         return self.radius * self.radius * 3.14
-
 
 class Triangle(Shape):
     def __init__(self, length, height):
@@ -44,7 +39,7 @@ circle_area = circle.area()
 rectangle_area = rectangle.area()
 triangle_area = triangle.area()
 
-# Вывод результатов
+# Вывод результатов!
 print("Площадь круга:", circle_area)
 print("Площадь прямоугольника:", rectangle_area)
 print("Площадь треугольника:", triangle_area)
