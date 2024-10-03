@@ -1,5 +1,5 @@
 import os
-from _collections_abc import Iterator
+from collections.abc import Iterator
 
 
 def gen_files_path(user_file: str, path=None) -> Iterator:
