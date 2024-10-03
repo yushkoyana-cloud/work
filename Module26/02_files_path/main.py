@@ -24,7 +24,8 @@ def gen_files_path(user_file: str, path=None) -> Iterator:
 
 
 def main():
-    name_file = "README.txt"#input("Введите файл, для поиска: ")
+    name_file = input("Введите файл, для поиска: ")
+    # "README.txt"
 
 
     for name in gen_files_path(name_file, "C:\Program Files\Java\jre-1.8"):
