@@ -4,7 +4,6 @@ import datetime
 # Изменяя N можно управлять количеством строк в файле
 N = 100_000_000
 
-
 error_names = ['ValueError', 'ArithmeticError', 'AssertionError', 'ImportError', 'NameError', 'OSError']
 
 with open('work_logs.txt', 'w', encoding='utf8') as file:

@@ -1,16 +1,31 @@
-# TODO здесь писать код
+import os
+from collections.abc import Iterable
 
 
-# При помощи модуля os (и функции join) сформируйте пути до файлов work_logs.txt и output.txt в папке data
-# (output.txt может не быть в папке data, но его нужно будет там создать, при помощи кода)
-input_file_path = ...
-output_file_path = ...
-# Документация по join https://docs-python.ru/standart-library/modul-os-path-python/funktsija-join-modulja-os-path/
+def error_log_generator(path: str, text: str) -> Iterable:
+    """Функция error_log_generator получат путь к файлу, обрабатывает его и отправляет строку с ошибкой."""
+    with open(path, 'r', encoding='utf8') as file_out:
+        for line in file_out:
+            if text in line:
+                yield line
 
-# Не забудьте проверить наличие файлов перед тем как начать работу с ними
-# https://docs-python.ru/standart-library/modul-os-path-python/funktsija-exists-modulja-os-path/
 
-with open(output_file_path, 'w') as output:
-    for error_line in error_log_generator(input_file_path):
-        output.write(error_line)
-print("Файл успешно обработан.")
+def main():
+    input_file_path = os.path.join('data', 'work_logs.txt')
+    output_file_path = os.path.join('data', 'output.txt')
+
+    error_message = 'ERROR'
+    try:
+        """Проверяем обрабатываем файл на наличие, лог-файл не проверяем, т.к. он создаться при записи."""
+        if os.path.exists(input_file_path):
+            with open(output_file_path, 'w', encoding='utf8') as output:
+                for error_line in error_log_generator(input_file_path, error_message):
+                    output.write(error_line)
+            print("\nФайл успешно обработан.")
+        else:
+            raise FileNotFoundError('\nВ указанной директории файл отсутствует.')
+    except FileNotFoundError as exc:
+        print(exc)
+
+
+main()
