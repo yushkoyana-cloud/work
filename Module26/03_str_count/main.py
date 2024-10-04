@@ -9,7 +9,10 @@ def strings_count(directory: str) -> Iterator:
             if os.path.join(root, file).endswith('.py'):
                 curr_file = open(os.path.join(root, file), 'r', encoding='utf-8')
                 for line in curr_file.readlines():
-                    if not (line == '\n' or line.strip().startswith(('"', '#', "'"))):
+                    if not (line == '\n' or line.strip().startswith(('"', '#', "'"))
+                            or line.strip().startswith(('"""', "'''"))):
+
+                        # обрабатываем комментарии вида """ и ''''"):
                         # NOTE для обработки многострочных комментариев нужно дополнить данный алгоритм
                         # сейчас всё, что будет находиться на строках между ''' или """ не будет учтено как комментарий
                         count += 1
