@@ -1,3 +1,5 @@
+from pprint import pprint
+
 import requests, json
 
 
@@ -41,7 +43,7 @@ def starscraping(url: str = 'https://swapi.dev/api/'):
 
 
 def main():
-    print(starscraping())
+    pprint(starscraping())  # NOTE для форматированного оформления ответа в консоли можно использовать эту функцию
 
 
 if __name__ == '__main__':
